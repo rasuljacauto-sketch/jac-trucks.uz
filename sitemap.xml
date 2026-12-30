@@ -1,9 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://jac-trucks.uz/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url><loc>https://jac-trucks.uz/</loc><lastmod>2026-12-30</lastmod><priority>1.0</priority></url>
+<url><loc>https://jac-trucks.uz/x200-shassi/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/x200-bortovoy/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/x200-s-tentom/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/x200-promtovarny/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/n90-shassi/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/n90-bortovoy/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/n90-s-tentom/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/n90-furgon/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/q7/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/k7/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/t8/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/t9/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/m3/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/sunray/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/m3-luxe/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/m4-luxe/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/sunray-luxe/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/rf8/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/js8/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://jac-trucks.uz/js6-hybrid/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
 </urlset>
